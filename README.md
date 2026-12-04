@@ -1,29 +1,19 @@
-# CODING REPOSITORY
+# Learning Python
 
-**Learning Software**
->it's hard, but still fun though
-
----
-
-|  Name  |  University and Department  |
-|-|-|
-|Serkan|Metu - Computer Engineering|
-
----
-
-All my focus is on ***Python*** at the moment
----------------
->i'll be pleased if you make pull request on my works.
->
->
->> you can ask questions but i dont think i'm that skillful in Python, ***for now***
+**Serkan** - METU Computer Engineering
 
 
+## 📁 Repository Structure
 
-Contact
----------------
-+ [Instagram](https://www.instagram.com/serkan.erts)
-+ [LinkedIn](https://www.linkedin.com/in/buboylesusoyle/)
-+ [Twitter](https://twitter.com/kuroschin)
-+ sekuroschin@gmail.com
+| Folder | Contents |
+|---|---|
+| [`basics/`](basics) | First steps: input/output, conditionals, loops, strings, lists, dictionaries |
+| [`math-problems/`](math-problems) | Number theory and math: GCD, LCM, primes, factorial, Fibonacci, perfect and Armstrong numbers, quadratic roots |
+| [`projects/`](projects) | Small programs: calculators, a number guessing game, a password generator, a dice simulation |
+| [`project-euler/`](project-euler) | Solutions to [Project Euler](https://projecteuler.net/) problems |
 
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/serkanertas/)
+- srknerts@gmail.com
